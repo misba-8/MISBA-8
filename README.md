@@ -84,6 +84,12 @@
   </a>
 </p>
 
+- 💼 LinkedIn: https://www.linkedin.com/in/misba-khan-4864403b3/
+- 📧 Email: khanmisba4683@gmail.com 
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
 ---
 
 <h3 align="center">✨ Learning Every Day, Growing Every Day! ✨</h3>
