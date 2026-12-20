@@ -22,9 +22,14 @@
 
 ## 🛠️ My Technical Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,java,git,github,vscode" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode" />
 </p>
+
+<p align="center">
+  Python | Java | HTML | CSS | Git | GitHub | VS Code
+</p>
+
 
 ---
 
