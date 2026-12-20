@@ -73,3 +73,13 @@
 <h3 align="center">✨ Learning Every Day, Growing Every Day! ✨</h3>
 
 <p align="center">Thank you for visiting my profile! ❤️</p>
+
+## 🐍 My GitHub Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/misba-8/MISBA-8/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/misba-8/MISBA-8/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/misba-8/MISBA-8/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
