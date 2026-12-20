@@ -20,15 +20,18 @@
 
 ---
 
-## 🛠️ My Technical Skills
+## 💻 My Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode" />
-</p>
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-<p align="center">
-  Python | Java | HTML | CSS | Git | GitHub | VS Code
-</p>
+### Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Web Development
 
 
 ---
